@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Mi tienda</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+
+    <div class="container">
+
+        <div class="alert alert-info display-1 text-center my-5">
+            Mi tienda 🐍
+        </div>
+
+        <div class="card">
+            <h5 class="card-header">Productos - {{categoria}} </h5>
+            <div class="card-body">
+                <div class="row">
+                    {% for producto in productos %}
+                    <div class="col-4">
+                        <div class="card">
+                            <div class="card-body">
+                                <div class="card-title"> {{producto.nombre}} </div>
+                                <div class="card-text"> {{producto.descripcion}} </div>
+                                <div class="card-text"> {{producto.precio}} </div>
+
+                                <div class="d-grid">
+                                    <a href="" class="btn btn-primary"> Ver detalles</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
